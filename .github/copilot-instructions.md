@@ -1,0 +1,4 @@
+- This workspace contains a modern fantasy author website built with Next.js, Tailwind CSS, and Framer Motion.
+- Use the project root to install dependencies and run the development server.
+- Primary entry point: `app/page.tsx`.
+- Key styling: `app/globals.css`.
