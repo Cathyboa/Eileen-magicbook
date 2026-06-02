@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Navigation from './components/Navigation';
 import './globals.css';
 
-const title = 'Beneath the Moonlit Veil | Fantasy Novel';
+const title = 'Beneath the Moonlight | Fantasy Novel';
 const description = 'A magical young adult fantasy novel about courage, friendship, and emotional growth. Explore the world of Aravelle, meet unforgettable characters, and discover a magic system shaped by love and compassion.';
 const url = 'https://aravelle-novel.com';
 const ogImage = 'https://aravelle-novel.com/og-image.jpg';
@@ -20,10 +20,11 @@ export const metadata: Metadata = {
     'indie author',
   ],
   viewport: { width: 'device-width', initialScale: 1 },
-  authors: [{ name: 'Ava Larkspur' }],
-  creator: 'Ava Larkspur',
+  authors: [{ name: 'Eileen' }],
+  creator: 'Eileen',
   publisher: 'Aravelle Publishing',
   icons: {
+
     icon: '/favicon.ico',
   },
 
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     url,
     title,
     description,
-    siteName: 'Beneath the Moonlit Veil',
+    siteName: 'Beneath the Moonlight',
     images: [
       {
         url: ogImage,
@@ -99,11 +100,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               name: 'Beneath the Moonlit Veil',
               author: {
                 '@type': 'Person',
-                name: 'Ava Larkspur',
+                name: 'Eileen',
               },
-              datePublished: '2026-07-15',
+              datePublished: '2026-06-01',
               description,
-              inLanguage: 'en-US',
+              inLanguage: 'EN-NL-CN',
               genre: ['Young Adult', 'Fantasy', 'Romance'],
               image: ogImage,
             }),
